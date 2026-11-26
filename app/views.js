@@ -75,8 +75,8 @@
       chartBlock("gdp", "The economy, 2015–2024", "GDP at current prices, trillion yuan. Growth was 5.0% in 2024, the first year above ¥130 trillion.",
         seriesTable(gdpPts, "GDP (¥ trillion)")) +
       '<section class="panel"><h2>Also in 2024</h2><ul class="bullets">' +
-      '<li><strong>13.168 million</strong> new-energy vehicles rolled off the line, up 38.7% — about one in three cars made in China.</li>' +
-      '<li><strong>706.50 million tonnes</strong> of grain were harvested, up 1.6%, a record for a ninth straight year above 650 million tonnes.</li>' +
+      '<li><strong>13.168 million</strong> new-energy vehicles rolled off the line, up 38.7% — about two in five cars made in China.</li>' +
+      '<li><strong>706.50 million tonnes</strong> of grain were harvested, up 1.6%, a tenth straight year above 650 million tonnes.</li>' +
       '<li><strong>¥3,613.0 billion</strong> went into research and development, 2.68% of GDP — the world’s second-largest R&D spend.</li>' +
       '<li><strong>3.71 trillion kWh</strong> of electricity came from clean sources (hydro, nuclear, wind, solar), up 16.4%.</li>' +
       '<li><strong>68</strong> space launches were made in the year.</li></ul>' +

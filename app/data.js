@@ -76,7 +76,7 @@ window.STATDATA = {
     { name: "Shandong", gdp: 9856.58, growth: 5.7, capital: "Jinan", note: "China's industrial powerhouse" },
     { name: "Zhejiang", gdp: 9013.06, growth: 5.5, capital: "Hangzhou", note: "First year above ¥9 trillion" },
     { name: "Sichuan", gdp: 6469.70, growth: 5.7, capital: "Chengdu", note: "Economic engine of the west" },
-    { name: "Henan", gdp: 6359.00, growth: 5.1, capital: "Zhengzhou", note: "Most populous province" },
+    { name: "Henan", gdp: 6359.00, growth: 5.1, capital: "Zhengzhou", note: "A major grain-producing province" },
     { name: "Hubei", gdp: 6001.30, growth: 5.8, capital: "Wuhan", note: "First year above ¥6 trillion" },
     { name: "Fujian", gdp: 5776.10, growth: 5.5, capital: "Fuzhou", note: "Export-oriented coastal economy" },
     { name: "Shanghai", gdp: 5392.67, growth: 5.0, capital: "Shanghai", note: "First city above ¥5 trillion" },
